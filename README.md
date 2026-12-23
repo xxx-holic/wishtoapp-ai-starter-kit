@@ -7,6 +7,14 @@
 - 模型广场与实时价格：<https://sub2api.wishtoapp.com/model-plaza>
 - 机器可读价格快照（ai-transit.v1）：<https://sub2api.wishtoapp.com/api/public/transit/v1/snapshot>
 
+## 不调用模型，先估算用量
+
+```bash
+python -X utf8 scripts/api_budget.py gemini-3.8-flash --calls 500 --input 2000 --output 500 --days 30
+```
+
+Python 3.9+，仅标准库。在线模式只下载[公开价目 JSON](https://tools.wishtoapp.com/data/estimate.json)，不发送用量、提示词或密钥。下载后加 `--catalog estimate.json` 可离线运行。结果按分组和上下文档位逐条列出，请选择符合单次用量的档位；不含缓存、工具或图片费用。[浏览器计算器](https://tools.wishtoapp.com/go/estimate?s=starter_kit)
+
 ## 目录
 
 | 文件 | 用途 |
