@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="598" viewBox="0 0 1200 598" role="img" aria-labelledby="title">
+  <title id="title">API budget calculator · sample run using the offline demo catalogue</title>
+  <rect width="100%" height="100%" rx="16" fill="#102039"/>
+  <g font-family="Consolas,monospace" font-size="19" xml:space="preserve">
+    <text x="42" y="52" fill="#a7bdd9" font-size="17" letter-spacing="2">WISHTOAPP  /  API BUDGET                                    OFFLINE SAMPLE  ·  NOT A QUOTE</text>
+    <path d="M42 80 H1158" stroke="#304767"/>
+    <text x="42" y="120" fill="#66e4ca">$ python scripts/api_budget.py demo-model --catalog examples/demo.json</text>
+    <text x="42" y="162" fill="#e4eefa">{</text>
+    <text x="42" y="192" fill="#e4eefa">  "snapshot_cst": "offline example (not a live quote)",</text>
+    <text x="42" y="222" fill="#ffd680">  "monthly_calls": 15000,</text>
+    <text x="42" y="252" fill="#e4eefa">  "note": "Choose the applicable context tier. Excludes cache, tools, media and custom rates.",</text>
+    <text x="42" y="282" fill="#e4eefa">  "estimates": [</text>
+    <text x="42" y="312" fill="#e4eefa">    {</text>
+    <text x="42" y="342" fill="#e4eefa">      "model": "demo-model",</text>
+    <text x="42" y="372" fill="#e4eefa">      "tier": "sample",</text>
+    <text x="42" y="402" fill="#e4eefa">      "cny_per_m_in": "1",</text>
+    <text x="42" y="432" fill="#e4eefa">      "cny_per_m_out": "3",</text>
+    <text x="42" y="462" fill="#ffd680">      "base_cny": "52.500000"</text>
+    <text x="42" y="492" fill="#e4eefa">    }</text>
+    <text x="42" y="522" fill="#e4eefa">  ]</text>
+    <text x="42" y="552" fill="#e4eefa">}</text>
+  </g>
+</svg>
