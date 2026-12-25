@@ -1,7 +1,9 @@
+<img src="docs/wishtoapp-logo.png" alt="码愿 WishToApp" width="64" height="64">
+
 # WishToApp AI Starter Kit · Claude Code / Codex CLI / Cherry Studio 一键接入工具包
 
 > 零基础 3 分钟把 **Claude Code、OpenAI Codex CLI、Cherry Studio、Cline / Roo Code、Cursor、OpenAI SDK** 接到兼容 OpenAI / Anthropic 协议的 API 网关。
-> 默认示例使用 [码愿 WishToApp API 中转](https://sub2api.wishtoapp.com/?utm_source=github&utm_medium=starter_kit)（32 个公开分组 / 289 款模型，人民币 1:1 计价），也可以把 `BASE_URL` 换成任何兼容网关。
+> 默认示例使用 [码愿 WishToApp API 中转](https://sub2api.wishtoapp.com/?utm_source=github&utm_medium=starter_kit)（[当前分组和倍率](https://sub2api.wishtoapp.com/model-plaza)，人民币 1:1 计价），也可以把 `BASE_URL` 换成任何兼容网关。
 
 - 在线配置生成器 & 省钱计算器 & 本地 2FA 工具：<https://tools.wishtoapp.com/?utm_source=github>
 - 模型广场与实时价格：<https://sub2api.wishtoapp.com/model-plaza>
